@@ -1,4 +1,4 @@
-function App() {
+export default function App() {
   console.log("[App] Component rendered")
 
   return (
@@ -8,4 +8,3 @@ function App() {
   )
 }
 
-export default App
